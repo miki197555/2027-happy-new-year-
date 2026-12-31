@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#24143e">
+<title>แก้งลูกอ๊อส์ ♡ Happy New Year 2027</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  min-height:100vh;padding:24px 14px;display:flex;justify-content:center;align-items:center;
+  font-family:Tahoma,"Noto Sans Thai",sans-serif;color:#fff;
+  background:radial-gradient(circle at 20% 15%,#754e9c 0,#352052 38%,#171126 100%);
+  overflow-x:hidden
+}
+#stars{position:fixed;inset:0;overflow:hidden;pointer-events:none}
+.star{position:absolute;color:#f8d9ff;animation:twinkle 2.8s infinite alternate}
+@keyframes twinkle{from{opacity:.25;transform:scale(.75)}to{opacity:1;transform:scale(1.2)}}
+.card{
+  position:relative;z-index:1;width:min(100%,650px);padding:32px 24px;
+  border:1px solid #ffffff35;border-radius:26px;text-align:center;
+  background:#ffffff12;backdrop-filter:blur(12px);
+  box-shadow:0 15px 60px #08001470
+}
+.kicker{font-size:12px;letter-spacing:3px;color:#e8caff}
+h1{margin:12px 0;color:#ffd8f3;font-size:clamp(26px,6vw,38px);text-shadow:0 0 18px #e89cff}
+.year{font-size:clamp(48px,12vw,68px);font-weight:bold;color:#ffe6ad;text-shadow:0 0 22px #ffcf91}
+.time{margin:8px 0 18px;color:#f5d9ff;font-size:14px}
+.rule{width:75px;height:3px;border-radius:9px;background:#e8b5ff;margin:18px auto}
+.intro{line-height:1.9;color:#f3ddff;margin-bottom:22px}
+button{border:0;border-radius:30px;padding:14px 25px;font-size:16px;font-weight:bold;color:#4b2865;background:linear-gradient(120deg,#ffc5e7,#d5baff);cursor:pointer;transition:.2s}
+button:hover{transform:translateY(-2px);box-shadow:0 0 22px #eab5ff70}
+.letter{display:none;margin-top:25px;padding:25px 22px;border-radius:20px;background:#fff9ff;color:#563d67;text-align:left;line-height:2;font-size:15px;animation:fade .7s ease}
+.letter h2{text-align:center;color:#b56bc8;font-size:22px;margin-bottom:20px}
+.sign{text-align:center;color:#d15fae;font-weight:bold;font-size:24px;margin-top:20px}
+.footer{margin-top:25px;color:#e6caff;font-size:12px}
+.heart{position:fixed;bottom:-30px;z-index:3;pointer-events:none;animation:float 5s linear forwards}
+@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:480px){.card{padding:26px 16px}.letter{padding:20px 16px;font-size:14px}}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<main class="card">
+  <div class="kicker">A LITTLE NEW YEAR LETTER</div>
+  <h1>แก้งลูกอ๊อส์ ♡</h1>
+  <div class="year">2027</div>
+  <div class="time">00:00 · HAPPY NEW YEAR ✨</div>
+  <div class="rule"></div>
+  <p class="intro">ปีใหม่แล้ววว 🎆<br>มีข้อความเล็ก ๆ อยากบอกทุกคน<br>กดเปิดอ่านได้เลยนะ 💌</p>
+  <button id="openBtn" onclick="openLetter()">เปิดอ่านข้อความ 💌</button>
+  <article class="letter" id="letter">
+    <h2>แฮปปี้นิวเยียร์นะทุกคน ♡</h2>
+    ปีนี้ม่ายได้แลกเมล ฉันยุ่งมากจริงๆ แต่อยากเขียนข้อความนี้ให้ทุกคน<br><br>
+    ดีใจมากที่ได้เป็นเพื่อนพวกเองละได้อยู่ข้ามปีด้วยกัน ดีใจทุกครั้งที่ได้มีคนอยู่ด้วยเวลาเหงา คอยปลอบเวลาเศร้า และเล่นเกมด้วยกัน ถึงฉันจะเล่นไม่เก่งแต่อยากเล่นกับทุกคนนะ<br><br>
+    พวกเองเป็นเพื่อนที่ดีเสมอเลย ปีนี้ก็อยากให้ทุกคนได้ทำในสิ่งที่ตัวเองชอบ และมีความสุขนะ หวังให้พวกเองเจอคนรอบตัวที่หวังดีเสมอ กับพวกเองเจอแต่คนใจดีน่ารัก และประสบความสำเร็จกับสิ่งที่อยากจะตั้งใจทำในปีนี้<br><br>
+    แต่สิ่งที่ฉันหวังกับพวกเองมากที่สุดคืออยากสนิทและเป็นเพื่อนกันไปนานๆ นะ
+    <div class="sign">love you 520 &lt;3</div>
+  </article>
+  <div class="footer">made with love for my favorite people ♡</div>
+</main>
+<script>
+for(let i=0;i<42;i++){
+  const s=document.createElement("span");s.className="star";
+  s.textContent=["✦","✧","⋆","♡"][Math.floor(Math.random()*4)];
+  s.style.left=Math.random()*100+"%";s.style.top=Math.random()*100+"%";
+  s.style.fontSize=10+Math.random()*19+"px";s.style.animationDelay=Math.random()*3+"s";
+  document.getElementById("stars").appendChild(s);
+}
+function openLetter(){
+  document.getElementById("letter").style.display="block";
+  document.getElementById("openBtn").style.display="none";
+  for(let i=0;i<28;i++){
+    const h=document.createElement("div");h.className="heart";
+    h.textContent=["💗","♡","✨","💜"][Math.floor(Math.random()*4)];
+    h.style.left=Math.random()*100+"vw";h.style.animationDuration=3+Math.random()*4+"s";
+    document.body.appendChild(h);setTimeout(()=>h.remove(),7000);
+  }
+}
+</script>
+</body>
+</html>
